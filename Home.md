@@ -1,6 +1,6 @@
 ## Welcome to the NSAManifest wiki!
 
-<img src="https://static.tildacdn.com/tild3033-3931-4966-b230-303531376232/NSALAB.svg">
+![изображение](https://user-images.githubusercontent.com/111519369/185442247-c385ded1-2b81-401d-ae9c-57d6b73e6ec4.png)
 
 ### # NSAManifest
 Манифест команды NSALab (https://nsalab.org/)
